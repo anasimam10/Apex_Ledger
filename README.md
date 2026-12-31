@@ -4,6 +4,12 @@
 
 ---
 
+Team Members : Syed Anas Imam
+               Hafsa Faizee
+               Haroon Afzal
+               Abiha Kashif
+               Sandal 
+
 ## 1. Project Introduction & Main Objectives
 
 Conventional CRUD applications that mutate an `accounts.balance` column in application memory are vulnerable to lost updates, concurrent overdraft races, deadlocks, duplicate payment retries, and silent tampering. ApexLedger eliminates these failure modes directly at the database tier:
