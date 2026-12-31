@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="740" viewBox="0 0 1360 740">
+<rect x="0" y="0" width="1360" height="740" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1360" height="74" fill="#142D4C"/>
+<text x="26" y="28" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">ERD 04 — Reversals &amp; Idempotency (Chen Notation)</text>
+<text x="26" y="49" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#CBD5E1">Tables: idempotency_keys • transaction_reversals • referenced users &amp; transactions</text>
+<text x="26" y="66" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#94A3B8">Both transaction FKs in transaction_reversals carry UNIQUE constraints (1:0..1 roles); authorized_by links to users.</text>
+<path d="M 255 165 L 435 165" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="283.0" y="138" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="295" y="153" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 545 165 L 710 165" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 545 165 L 710 165" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="653.0" y="138" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="665" y="153" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<polygon points="490,142.0 545.0,165 490,188.0 435.0,165" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="490" y="169.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">creates</text>
+<path d="M 185 187 L 185 286" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="149.0" y="219" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="161" y="234" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 185 354 L 185 473" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 185 354 L 185 473" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="149.0" y="409" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="161" y="424" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<polygon points="185,289.0 272.0,320 185,351.0 98.0,320" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="185" y="317.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">owns</text>
+<text x="185" y="331.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">idempotency key</text>
+<path d="M 713 187 L 713 288" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="660.0" y="224" width="40.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="680" y="239" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">0..1</text>
+<path d="M 713 352 L 713 473" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 713 352 L 713 473" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="673.0" y="409" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="685" y="424" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<polygon points="713,291.0 787.0,320 713,349.0 639.0,320" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="713" y="317.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">is original</text>
+<text x="713" y="331.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">transaction</text>
+<path d="M 877 187 L 877 288" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="890.0" y="224" width="40.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="910" y="239" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">0..1</text>
+<path d="M 877 352 L 877 473" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 877 352 L 877 473" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="893.0" y="409" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="905" y="424" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<polygon points="877,291.0 951.0,320 877,349.0 803.0,320" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="877" y="317.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">is reversal</text>
+<text x="877" y="331.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">transaction</text>
+<path d="M 890 495 L 972 495" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 890 495 L 972 495" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="918.0" y="468" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="930" y="483" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<path d="M 1092 495 L 1125 495" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="1093.0" y="468" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="1105" y="483" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<polygon points="1032,470.0 1092.0,495 1032,520.0 972.0,495" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="1032" y="492.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">authorized</text>
+<text x="1032" y="506.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">by</text>
+<line x1="185" y1="495" x2="345" y2="385" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="345" cy="385" rx="65" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="345" y="383" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">user_id</text>
+<text x="345" y="398" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#B45309">UUID PK, FK</text>
+<line x1="185" y1="495" x2="395" y2="465" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="395" cy="465" rx="65" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="395" y="463" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">idempotency_key</text>
+<text x="395" y="478" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#B45309">VARCHAR(128) PK</text>
+<line x1="185" y1="495" x2="355" y2="575" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="355" cy="575" rx="65" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="355" y="573" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">request_hash</text>
+<text x="355" y="588" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">CHAR(64) SHA-256</text>
+<line x1="185" y1="495" x2="185" y2="610" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="185" cy="610" rx="65" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="185" y="608" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">response_status</text>
+<text x="185" y="623" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">INT</text>
+<line x1="185" y1="495" x2="75" y2="565" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="75" cy="565" rx="65" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="75" y="563" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">response_body</text>
+<text x="75" y="578" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">JSONB</text>
+<line x1="795" y1="495" x2="570" y2="442" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="570" cy="442" rx="64" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="570" y="440" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">reversal_id</text>
+<text x="570" y="455" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#B45309">BIGINT PK</text>
+<line x1="795" y1="495" x2="540" y2="520" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="540" cy="520" rx="64" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="540" y="518" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">original_tx_id</text>
+<text x="540" y="533" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">UUID UK, FK</text>
+<line x1="795" y1="495" x2="570" y2="595" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="570" cy="595" rx="64" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="570" y="593" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">reversal_tx_id</text>
+<text x="570" y="608" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">UUID UK, FK</text>
+<line x1="795" y1="495" x2="730" y2="608" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="730" cy="608" rx="64" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="730" y="606" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">reason</text>
+<text x="730" y="621" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">VARCHAR(255)</text>
+<line x1="795" y1="495" x2="885" y2="608" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="885" cy="608" rx="64" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="885" y="606" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">authorized_by</text>
+<text x="885" y="621" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">UUID FK</text>
+<line x1="795" y1="495" x2="1025" y2="585" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="1025" cy="585" rx="64" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="1025" y="583" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">reversed_at</text>
+<text x="1025" y="598" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">TIMESTAMPTZ</text>
+<rect x="115.0" y="144.0" width="140" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="185" y="164" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<text x="185" y="180" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">ref ERD 01</text>
+<rect x="705.0" y="144.0" width="180" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="795" y="164" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<text x="795" y="180" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">ref ERD 03</text>
+<rect x="102.5" y="474.0" width="165" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="185" y="500" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">idempotency_keys</text>
+<rect x="700.0" y="474.0" width="190" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="795" y="500" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transaction_reversals</text>
+<rect x="1125.0" y="474.0" width="140" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1195" y="494" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<text x="1195" y="510" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">authorizer role</text>
+<polygon points="35,648 1315,648 1325,658 1325,682 35,682" fill="#FFF8EC" stroke="#E5C07B" stroke-width="1.2"/>
+<polyline points="1315,648 1315,658 1325,658" fill="none" stroke="#E5C07B" stroke-width="1.1"/>
+<text x="47" y="669.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">CHECK (original_transaction_id &lt;&gt; reversal_transaction_id). fn_idempotency_begin replays identical payload hashes or raises 409 IDEMPOTENCY_KEY_REUSED.</text>
+<rect x="35" y="690" width="1290" height="44" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="53" y="702.0" width="32" height="20" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="1.6"/>
+<text x="93" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Entity</text>
+<polygon points="170,700.0 192,712.0 170,724.0 148,712.0" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.5"/>
+<text x="200" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Relationship</text>
+<ellipse cx="320" cy="712.0" rx="20" ry="11" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="348" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Attribute (oval)</text>
+<text x="470" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">PK</text>
+<text x="489" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">= primary key (underlined)</text>
+<text x="655" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">FK = foreign key  |  UK = unique</text>
+<line x1="870" y1="710.0" x2="904" y2="710.0" stroke="#1E293B" stroke-width="1.6"/>
+<line x1="870" y1="714.0" x2="904" y2="714.0" stroke="#1E293B" stroke-width="1.6"/>
+<text x="912" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">= total participation</text>
+<text x="1070" y="716.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">1 / N / 0..1 = cardinality</text>
+</svg>

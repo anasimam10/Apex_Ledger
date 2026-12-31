@@ -1,0 +1,18 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+*.dump
+backups/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Next.js / Node
+ui/node_modules/
+ui/.next/
+ui/out/
+ui/build/
+npm-debug.log*

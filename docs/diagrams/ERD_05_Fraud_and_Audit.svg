@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="790" viewBox="0 0 1440 790">
+<rect x="0" y="0" width="1440" height="790" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1440" height="74" fill="#142D4C"/>
+<text x="26" y="28" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">ERD 05 — Fraud Detection &amp; Audit Trail (Chen Notation)</text>
+<text x="26" y="49" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#CBD5E1">Tables: fraud_rules (+rule_config [M10]) • fraud_alerts (+dismissed_at [M11]) • ledger_audit_log</text>
+<text x="26" y="66" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#94A3B8">fraud_alerts maintains UNIQUE(rule_id, account_id, transaction_id); ledger_audit_log has no declared FK by design.</text>
+<path d="M 309 240 L 425 240" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="333.0" y="213" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="345" y="228" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 535 240 L 681 240" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 535 240 L 681 240" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="623.0" y="213" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="635" y="228" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<polygon points="480,216.0 535.0,240 480,264.0 425.0,240" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="480" y="244.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">triggers</text>
+<path d="M 829 232 L 1045 232 L 1045 165 L 1193 165" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 829 232 L 1045 232 L 1045 165 L 1193 165" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="873.0" y="205" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="885" y="220" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<polygon points="1045,172.0 1121.0,200 1045,228.0 969.0,200" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="1045" y="197.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">raises alert</text>
+<text x="1045" y="211.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">for account</text>
+<path d="M 1122 165 L 1193 165" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="1143.0" y="138" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="1155" y="153" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 829 248 L 1045 248 L 1045 360 L 1190 360" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 829 248 L 1045 248 L 1045 360 L 1190 360" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="873.0" y="253" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="885" y="268" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<polygon points="1045,278.0 1117.0,305 1045,332.0 973.0,305" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="1045" y="302.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">flags alert</text>
+<text x="1045" y="316.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">for TX</text>
+<path d="M 1118 360 L 1190 360" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="1143.0" y="333" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="1155" y="348" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<line x1="235" y1="240" x2="78" y2="130" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="78" cy="130" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="78" y="128" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">rule_id</text>
+<text x="78" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#B45309">INT PK</text>
+<line x1="235" y1="240" x2="235" y2="130" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="235" cy="130" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="235" y="128" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">rule_code</text>
+<text x="235" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">VARCHAR(30) UK</text>
+<line x1="235" y1="240" x2="395" y2="130" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="395" cy="130" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="395" y="128" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">rule_name / severity</text>
+<text x="395" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">VARCHAR / LOW-HIGH</text>
+<line x1="235" y1="240" x2="78" y2="355" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="78" cy="355" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="78" y="353" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">min_count / amount</text>
+<text x="78" y="368" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">INT / NUM(15,2)</text>
+<line x1="235" y1="240" x2="235" y2="355" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="235" cy="355" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="235" y="353" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">window_sec / enabled</text>
+<text x="235" y="368" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">INT / BOOLEAN</text>
+<line x1="235" y1="240" x2="395" y2="355" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="395" cy="355" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="395" y="353" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">rule_config</text>
+<text x="395" y="368" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#6D28D9">JSONB [M10 + M11]</text>
+<line x1="755" y1="240" x2="595" y2="130" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="595" cy="130" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="595" y="128" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">alert_id</text>
+<text x="595" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#B45309">BIGINT PK</text>
+<line x1="755" y1="240" x2="755" y2="130" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="755" cy="130" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="755" y="128" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">rule_id / account_id</text>
+<text x="755" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">INT FK / UUID FK</text>
+<line x1="755" y1="240" x2="915" y2="130" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="915" cy="130" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="915" y="128" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">transaction_id</text>
+<text x="915" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">UUID FK</text>
+<line x1="755" y1="240" x2="595" y2="355" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="595" cy="355" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="595" y="353" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">alert_status</text>
+<text x="595" y="368" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">OPEN/DISM/CONF</text>
+<line x1="755" y1="240" x2="755" y2="355" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="755" cy="355" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="755" y="353" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">evidence_data</text>
+<text x="755" y="368" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">JSONB</text>
+<line x1="755" y1="240" x2="915" y2="355" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="915" cy="355" rx="74" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="915" y="353" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">dismissed_at / det.</text>
+<text x="915" y="368" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#6D28D9">TIMESTAMPTZ [M11]</text>
+<line x1="620" y1="575" x2="395" y2="470" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="395" cy="470" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="395" y="468" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">log_id</text>
+<text x="395" y="483" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#B45309">BIGSERIAL PK</text>
+<line x1="620" y1="575" x2="545" y2="470" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="545" cy="470" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="545" y="468" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">entity_name</text>
+<text x="545" y="483" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">VARCHAR(30)</text>
+<line x1="620" y1="575" x2="695" y2="470" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="695" cy="470" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="695" y="468" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">record_id</text>
+<text x="695" y="483" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">TEXT</text>
+<line x1="620" y1="575" x2="845" y2="470" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="845" cy="470" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="845" y="468" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">action_type</text>
+<text x="845" y="483" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">INS / UPD / DEL</text>
+<line x1="620" y1="575" x2="395" y2="672" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="395" cy="672" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="395" y="670" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">prev / new_state</text>
+<text x="395" y="685" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">JSONB</text>
+<line x1="620" y1="575" x2="545" y2="672" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="545" cy="672" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="545" y="670" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">executed_by / at</text>
+<text x="545" y="685" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">TEXT / TIMESTAMPTZ</text>
+<line x1="620" y1="575" x2="705" y2="672" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="705" cy="672" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="705" y="670" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">previous_hash</text>
+<text x="705" y="685" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">CHAR(64) SHA-256</text>
+<line x1="620" y1="575" x2="865" y2="672" stroke="#64748B" stroke-width="1.3"/>
+<ellipse cx="865" cy="672" rx="68" ry="23" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="865" y="670" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="600" fill="#1E293B">current_hash</text>
+<text x="865" y="685" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">CHAR(64) SHA-256</text>
+<rect x="161.0" y="219.0" width="148" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="235" y="245" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">fraud_rules</text>
+<rect x="681.0" y="219.0" width="148" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="755" y="245" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">fraud_alerts</text>
+<rect x="1193.0" y="144.0" width="144" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1265" y="164" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">accounts</text>
+<text x="1265" y="180" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">ref ERD 02</text>
+<rect x="1190.0" y="339.0" width="150" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1265" y="359" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<text x="1265" y="375" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">ref ERD 03</text>
+<rect x="537.5" y="554.0" width="165" height="42" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="620" y="580" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">ledger_audit_log</text>
+<polygon points="1020,520 1395,520 1405,530 1405,620 1020,620" fill="#FFF8EC" stroke="#E5C07B" stroke-width="1.2"/>
+<polyline points="1395,520 1395,530 1405,530" fill="none" stroke="#E5C07B" stroke-width="1.1"/>
+<text x="1032" y="550.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">NO DECLARED FK: ledger_audit_log stores</text>
+<text x="1032" y="566.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">(entity_name, record_id) across journal_entries,</text>
+<text x="1032" y="582.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">transactions, accounts, and fraud_rules [M10].</text>
+<text x="1032" y="598.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Soft-deleted rules &amp; expired alerts stay intact.</text>
+<rect x="35" y="730" width="1370" height="44" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="53" y="742.0" width="32" height="20" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="1.6"/>
+<text x="93" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Entity</text>
+<polygon points="170,740.0 192,752.0 170,764.0 148,752.0" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.5"/>
+<text x="200" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Relationship</text>
+<ellipse cx="320" cy="752.0" rx="20" ry="11" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="348" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Attribute (oval)</text>
+<text x="470" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">PK</text>
+<text x="489" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">= primary key (underlined)</text>
+<text x="655" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">FK = foreign key  |  UK = unique</text>
+<line x1="870" y1="750.0" x2="904" y2="750.0" stroke="#1E293B" stroke-width="1.6"/>
+<line x1="870" y1="754.0" x2="904" y2="754.0" stroke="#1E293B" stroke-width="1.6"/>
+<text x="912" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">= total participation</text>
+<text x="1070" y="756.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">1 / N / 0..1 = cardinality</text>
+</svg>

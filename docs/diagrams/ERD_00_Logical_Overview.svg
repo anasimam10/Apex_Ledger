@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1260" viewBox="0 0 1280 1260">
+<rect x="0" y="0" width="1280" height="1260" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1280" height="74" fill="#142D4C"/>
+<text x="26" y="28" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">ApexLedger v3.4 — Chen ERD Relationship Overview</text>
+<text x="26" y="49" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#CBD5E1">14 logical tables  •  17 declared foreign-key constraints  •  cardinalities and participation shown explicitly</text>
+<text x="26" y="66" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#94A3B8">Detailed column attributes appear on ERD 01 through ERD 05. Additive columns: fraud_rules.rule_config [M10] and fraud_alerts.dismissed_at [M11].</text>
+<text x="30" y="104" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E4E68">IDENTITY &amp; ACCESS</text>
+<line x1="210" y1="100" x2="1245" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M 255 130 L 558 130" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="310.0" y="104" width="40.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="119" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">0..1</text>
+<path d="M 722 130 L 1025 130" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 130 L 1025 130" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="104" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="119" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<rect x="92.5" y="112.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="135" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<polygon points="640,104.0 723.0,130 640,156.0 557.0,130" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="127.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">has customer</text>
+<text x="640" y="141.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">profile</text>
+<rect x="1022.5" y="112.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="135" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">customers</text>
+<path d="M 255 182 L 558 182" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="156" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="171" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 182 L 1025 182" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 182 L 1025 182" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="156" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="171" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="164.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="187" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<polygon points="640,156.0 723.0,182 640,208.0 557.0,182" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="179.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">has</text>
+<text x="640" y="193.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">assignment</text>
+<rect x="1022.5" y="164.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="187" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">user_roles</text>
+<path d="M 255 234 L 558 234" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="208" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="223" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 234 L 1025 234" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 234 L 1025 234" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="208" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="223" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="216.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="239" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">roles</text>
+<polygon points="640,208.0 723.0,234 640,260.0 557.0,234" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="238.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">assigned in</text>
+<rect x="1022.5" y="216.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="239" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">user_roles</text>
+<text x="30" y="305" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E4E68">ACCOUNTS &amp; LEDGER</text>
+<line x1="210" y1="301" x2="1245" y2="301" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M 255 331 L 558 331" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="305" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="320" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 331 L 1025 331" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 331 L 1025 331" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="305" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="320" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="313.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="336" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">customers</text>
+<polygon points="640,305.0 723.0,331 640,357.0 557.0,331" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="335.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">owns</text>
+<rect x="1022.5" y="313.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="336" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">accounts</text>
+<path d="M 255 383 L 558 383" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="357" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="372" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 383 L 1025 383" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 383 L 1025 383" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="357" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="372" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="365.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="388" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">ledger_accounts</text>
+<polygon points="640,357.0 723.0,383 640,409.0 557.0,383" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="387.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">used by</text>
+<rect x="1022.5" y="365.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="388" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">accounts</text>
+<path d="M 255 435 L 558 435" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="409" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="424" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 435 L 1025 435" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 435 L 1025 435" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="409" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="424" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="417.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="440" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">currencies</text>
+<polygon points="640,409.0 723.0,435 640,461.0 557.0,435" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="439.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">denominates</text>
+<rect x="1022.5" y="417.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="440" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">ledger_accounts</text>
+<text x="30" y="505" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E4E68">TRANSACTION ENGINE</text>
+<line x1="210" y1="501" x2="1245" y2="501" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M 255 531 L 558 531" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="505" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="520" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 531 L 1025 531" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 531 L 1025 531" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="505" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="520" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="513.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="536" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<polygon points="640,505.0 723.0,531 640,557.0 557.0,531" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="535.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">creates</text>
+<rect x="1022.5" y="513.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="536" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<path d="M 255 583 L 558 583" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="557" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="572" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 583 L 1025 583" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 583 L 1025 583" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="557" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="572" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="565.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="588" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<polygon points="640,557.0 723.0,583 640,609.0 557.0,583" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="587.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">produces</text>
+<rect x="1022.5" y="565.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="588" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">journal_entries</text>
+<path d="M 255 635 L 558 635" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="609" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="624" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 635 L 1025 635" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="942.0" y="609" width="26.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="624" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N*</text>
+<rect x="92.5" y="617.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="640" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">accounts</text>
+<polygon points="640,609.0 723.0,635 640,661.0 557.0,635" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="632.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">sub-ledger</text>
+<text x="640" y="646.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">line</text>
+<rect x="1022.5" y="617.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="640" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">journal_entries</text>
+<path d="M 255 687 L 558 687" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="661" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="676" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 687 L 1025 687" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 687 L 1025 687" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="661" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="676" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="669.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="692" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">ledger_accounts</text>
+<polygon points="640,661.0 723.0,687 640,713.0 557.0,687" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="691.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">books</text>
+<rect x="1022.5" y="669.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="692" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">journal_entries</text>
+<path d="M 255 739 L 558 739" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="713" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="728" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 739 L 1025 739" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 739 L 1025 739" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="713" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="728" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="721.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="744" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<polygon points="640,713.0 723.0,739 640,765.0 557.0,739" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="743.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">owns key</text>
+<rect x="1022.5" y="721.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="744" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">idempotency_keys</text>
+<text x="30" y="795" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E4E68">REVERSALS &amp; AUTHORIZATION</text>
+<line x1="210" y1="791" x2="1245" y2="791" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M 255 821 L 558 821" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="310.0" y="795" width="40.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="810" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">0..1</text>
+<path d="M 722 821 L 1025 821" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 821 L 1025 821" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="795" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="810" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<rect x="92.5" y="803.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="826" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<polygon points="640,795.0 723.0,821 640,847.0 557.0,821" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="818.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">is original</text>
+<text x="640" y="832.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">in</text>
+<rect x="1022.5" y="803.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="826" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transaction_reversals</text>
+<path d="M 255 873 L 558 873" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="310.0" y="847" width="40.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="862" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">0..1</text>
+<path d="M 722 873 L 1025 873" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 873 L 1025 873" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="847" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="862" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<rect x="92.5" y="855.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="878" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<polygon points="640,847.0 723.0,873 640,899.0 557.0,873" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="870.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">is reversal</text>
+<text x="640" y="884.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">in</text>
+<rect x="1022.5" y="855.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="878" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transaction_reversals</text>
+<path d="M 255 925 L 558 925" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="899" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="914" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 925 L 1025 925" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 925 L 1025 925" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="899" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="914" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="907.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="930" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">users</text>
+<polygon points="640,899.0 723.0,925 640,951.0 557.0,925" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="929.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">authorizes</text>
+<rect x="1022.5" y="907.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="930" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transaction_reversals</text>
+<text x="30" y="990" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E4E68">FRAUD &amp; AUDIT</text>
+<line x1="210" y1="986" x2="1245" y2="986" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M 255 1016 L 558 1016" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="990" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="1005" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 1016 L 1025 1016" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 1016 L 1025 1016" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="990" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="1005" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="998.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="1021" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">fraud_rules</text>
+<polygon points="640,990.0 723.0,1016 640,1042.0 557.0,1016" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="1020.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">triggers</text>
+<rect x="1022.5" y="998.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="1021" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">fraud_alerts</text>
+<path d="M 255 1068 L 558 1068" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="1042" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="1057" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 1068 L 1025 1068" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 1068 L 1025 1068" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="1042" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="1057" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="1050.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="1073" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">accounts</text>
+<polygon points="640,1042.0 723.0,1068 640,1094.0 557.0,1068" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="1072.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">raises</text>
+<rect x="1022.5" y="1050.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="1073" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">fraud_alerts</text>
+<path d="M 255 1120 L 558 1120" fill="none" stroke="#334155" stroke-width="1.6"/>
+<rect x="318.0" y="1094" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="330" y="1109" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1</text>
+<path d="M 722 1120 L 1025 1120" fill="none" stroke="#1E293B" stroke-width="5.0"/>
+<path d="M 722 1120 L 1025 1120" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+<rect x="943.0" y="1094" width="24.0" height="22" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="955" y="1109" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">N</text>
+<rect x="92.5" y="1102.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="1125" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">transactions</text>
+<polygon points="640,1094.0 723.0,1120 640,1146.0 557.0,1120" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.8"/>
+<text x="640" y="1124.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">flags</text>
+<rect x="1022.5" y="1102.0" width="165" height="36" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="1105" y="1125" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">fraud_alerts</text>
+<rect x="92.5" y="1149.0" width="165" height="38" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="2"/>
+<text x="175" y="1167" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#0F172A">ledger_audit_log</text>
+<text x="175" y="1183" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">no declared FK</text>
+<polygon points="290,1144 1235,1144 1245,1154 1245,1194 290,1194" fill="#FFF8EC" stroke="#E5C07B" stroke-width="1.2"/>
+<polyline points="1235,1144 1235,1154 1245,1154" fill="none" stroke="#E5C07B" stroke-width="1.1"/>
+<text x="302" y="1165.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">ledger_audit_log tracks journal_entries, transactions, accounts &amp; fraud_rules [M10] via (entity_name, record_id).</text>
+<text x="302" y="1181.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">* journal_entries.account_id is nullable (NULL = bank Vault Cash 1000-*). Strictly 14 logical tables.</text>
+<rect x="30" y="1205" width="1215" height="44" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="48" y="1217.0" width="32" height="20" rx="2" fill="#E6F1F6" stroke="#1E4E68" stroke-width="1.6"/>
+<text x="88" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Entity</text>
+<polygon points="165,1215.0 187,1227.0 165,1239.0 143,1227.0" fill="#FFF3CD" stroke="#C88A16" stroke-width="1.5"/>
+<text x="195" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Relationship</text>
+<ellipse cx="315" cy="1227.0" rx="20" ry="11" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="343" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Attribute (oval)</text>
+<text x="465" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" text-decoration="underline" fill="#0F294A">PK</text>
+<text x="484" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">= primary key (underlined)</text>
+<text x="650" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">FK = foreign key  |  UK = unique</text>
+<line x1="865" y1="1225.0" x2="899" y2="1225.0" stroke="#1E293B" stroke-width="1.6"/>
+<line x1="865" y1="1229.0" x2="899" y2="1229.0" stroke="#1E293B" stroke-width="1.6"/>
+<text x="907" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">= total participation</text>
+<text x="1065" y="1231.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">1 / N / 0..1 = cardinality</text>
+</svg>

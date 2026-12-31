@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="840" viewBox="0 0 1540 840">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#475569"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#C87420"/></marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0F766E"/></marker>
+<marker id="arr-navy" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E5288"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#5B3FA6"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#B91C1C"/></marker>
+</defs>
+<rect x="0" y="0" width="1540" height="840" fill="#FFFFFF"/>
+<text x="770.0" y="34" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0F294A">DFD LEVEL 2  |  BANKING TRANSACTIONS &amp; FRAUD DETECTION</text>
+<text x="770.0" y="58" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Posting and commit checks  •  triggered audit  •  custom rule builder [M10/11] &amp; compliance scan  •  reversal</text>
+<rect x="21.5" y="323.0" width="125" height="44" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="84" y="349.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Teller</text>
+<rect x="21.5" y="398.0" width="125" height="44" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="84" y="424.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Customer</text>
+<rect x="15.0" y="502.0" width="138" height="46" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="84" y="529.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Administrator</text>
+<rect x="331.0" y="651.0" width="178" height="48" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="420" y="679.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Compliance Officer</text>
+<ellipse cx="245" cy="415" rx="92" ry="36" fill="#EDF4FA" stroke="#1E5288" stroke-width="2"/>
+<text x="245" y="410.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.1 Validate request</text>
+<text x="245" y="427.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">&amp; actor permissions</text>
+<ellipse cx="420" cy="285" rx="108" ry="36" fill="#EDF4FA" stroke="#1E5288" stroke-width="2"/>
+<text x="420" y="280.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.2 Reserve idempotency</text>
+<text x="420" y="297.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">key (deposit/transfer)</text>
+<ellipse cx="670" cy="310" rx="108" ry="38" fill="#EDF4FA" stroke="#1E5288" stroke-width="2"/>
+<text x="670" y="305.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.3 Lock accounts; check</text>
+<text x="670" y="322.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">status, currency &amp; limits</text>
+<ellipse cx="895" cy="275" rx="98" ry="36" fill="#EDF4FA" stroke="#1E5288" stroke-width="2"/>
+<text x="895" y="270.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.4 Post TX header +</text>
+<text x="895" y="287.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">double-entry lines</text>
+<ellipse cx="1125" cy="275" rx="108" ry="38" fill="#F4F1FA" stroke="#5B3FA6" stroke-width="2"/>
+<text x="1125" y="270.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.5 Deferred COMMIT</text>
+<text x="1125" y="287.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">SUM(DEBIT)=SUM(CREDIT)</text>
+<ellipse cx="1370" cy="275" rx="108" ry="38" fill="#F4F1FA" stroke="#5B3FA6" stroke-width="2"/>
+<text x="1370" y="270.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.6 Audit triggers append</text>
+<text x="1370" y="287.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">SHA-256 hash chain</text>
+<ellipse cx="700" cy="565" rx="108" ry="38" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<text x="700" y="560.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.7 Run fraud scan on</text>
+<text x="700" y="577.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">POSTED v_transfer_edges</text>
+<ellipse cx="935" cy="650" rx="108" ry="38" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<text x="935" y="645.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.8 Persist alerts &amp;</text>
+<text x="935" y="662.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">retention triage [M11]</text>
+<ellipse cx="1135" cy="762" rx="118" ry="38" fill="#EDF4FA" stroke="#1E5288" stroke-width="2"/>
+<text x="1135" y="757.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2.9 Authorized reversal</text>
+<text x="1135" y="774.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">posts mirrored entries</text>
+<path d="M 356.0 451.0 A 74.0 9 0 0 1 504.0 451.0 L 504.0 489.0 A 74.0 9 0 0 1 356.0 489.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 356.0 451.0 A 74.0 9 0 0 0 504.0 451.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="430" y="469.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D1 Identity &amp; roles</text>
+<text x="430" y="484.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">users • roles • user_roles</text>
+<path d="M 554.0 177.0 A 71.0 9 0 0 1 696.0 177.0 L 696.0 213.0 A 71.0 9 0 0 1 554.0 213.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 554.0 177.0 A 71.0 9 0 0 0 696.0 177.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="625" y="194.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D3 Idempotency</text>
+<text x="625" y="209.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">idempotency_keys</text>
+<path d="M 1287.5 109.0 A 87.5 9 0 0 1 1462.5 109.0 L 1462.5 151.0 A 87.5 9 0 0 1 1287.5 151.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 1287.5 109.0 A 87.5 9 0 0 0 1462.5 109.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1375" y="129.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D5 Ledger lines</text>
+<text x="1375" y="144.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">journal_entries partitions</text>
+<path d="M 1287.0 431.0 A 88.0 9 0 0 1 1463.0 431.0 L 1463.0 479.0 A 88.0 9 0 0 1 1287.0 479.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 1287.0 431.0 A 88.0 9 0 0 0 1463.0 431.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1375" y="446.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D2 Account master</text>
+<text x="1375" y="462.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">accounts • customers</text>
+<text x="1375" y="477.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">ledger_accounts</text>
+<path d="M 1049.0 540.0 A 96.0 9 0 0 1 1241.0 540.0 L 1241.0 590.0 A 96.0 9 0 0 1 1049.0 590.0 Z" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<path d="M 1049.0 540.0 A 96.0 9 0 0 0 1241.0 540.0" fill="none" stroke="#C86D1F" stroke-width="1.6"/>
+<text x="1145" y="556.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D6 Fraud records</text>
+<text x="1145" y="572.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">fraud_rules (+rule_config)</text>
+<text x="1145" y="587.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">fraud_alerts (+dismissed_at)</text>
+<path d="M 1287.0 629.0 A 88.0 9 0 0 1 1463.0 629.0 L 1463.0 671.0 A 88.0 9 0 0 1 1287.0 671.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 1287.0 629.0 A 88.0 9 0 0 0 1463.0 629.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1375" y="649.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D4 Transaction headers</text>
+<text x="1375" y="664.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">transactions • reversals</text>
+<path d="M 1352.0 764.0 A 73.0 9 0 0 1 1498.0 764.0 L 1498.0 800.0 A 73.0 9 0 0 1 1352.0 800.0 Z" fill="#F4F1FA" stroke="#5B3FA6" stroke-width="2"/>
+<path d="M 1352.0 764.0 A 73.0 9 0 0 0 1498.0 764.0" fill="none" stroke="#5B3FA6" stroke-width="1.6"/>
+<text x="1425" y="781.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">D7 Audit log</text>
+<text x="1425" y="796.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">ledger_audit_log</text>
+<polygon points="165,540 550,540 560,550 560,616 165,616" fill="#F4F7FB" stroke="#94A3B8" stroke-width="1.2"/>
+<polyline points="550,540 550,550 560,550" fill="none" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="177" y="566.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Admin manages custom fraud rules [M10/11] into D6 (audited to D7).</text>
+<text x="177" y="582.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Fraud scan is explicit COMPLIANCE_OFFICER execution, not an automatic</text>
+<text x="177" y="598.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">transfer trigger. Reversed TXs drop out of v_transfer_edges.</text>
+<path d="M 146 355 Q 185 375 196 385" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="151.0" y="345.0" width="54.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="178" y="358.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">deposit</text>
+<path d="M 146 420 L 154 418" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="120.0" y="394.0" width="60.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="150" y="407.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">transfer</text>
+<path d="M 153 512 Q 195 480 220 450" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="137.0" y="470.0" width="96.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="185" y="483.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">deposit/status</text>
+<path d="M 153 546 Q 230 822 1018 768" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="384.0" y="775.0" width="222.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="495" y="788.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">ADMIN reversal / rule CRUD [M10/11]</text>
+<path d="M 318 438 L 356 456" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="300.0" y="446.0" width="72.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="336" y="459.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">role check</text>
+<path d="M 288 384 Q 318 335 348 312" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="258.0" y="326.0" width="114.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="315" y="339.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">validated payload</text>
+<path d="M 526 292 L 564 304" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="518.0" y="272.0" width="54.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="545" y="285.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">reserve</text>
+<path d="M 498 258 L 556 208" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="471.0" y="212.0" width="90.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="516" y="225.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">SHA-256 check</text>
+<path d="M 774 298 L 802 284" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="768.0" y="264.0" width="36.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="786" y="277.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">safe</text>
+<path d="M 712 276 Q 860 104 1288 122" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="859.0" y="108.0" width="192.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="955" y="121.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">derived balance &amp; daily limits</text>
+<path d="M 728 342 Q 950 422 1287 452" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="920.0" y="402.0" width="180.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1010" y="415.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">LEAST/GREATEST lock &amp; status</text>
+<path d="M 993 275 L 1017 275" fill="none" stroke="#5B3FA6" stroke-width="1.7" marker-end="url(#arr-purple)"/>
+<rect x="981.0" y="248.0" width="48.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1005" y="261.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">verify</text>
+<path d="M 936 242 Q 1105 168 1288 146" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="1057.0" y="168.0" width="156.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1135" y="181.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">insert DEBIT/CREDIT rows</text>
+<path d="M 1233 275 L 1262 275" fill="none" stroke="#5B3FA6" stroke-width="1.7" marker-end="url(#arr-purple)"/>
+<rect x="1226.0" y="248.0" width="42.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1247" y="261.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">valid</text>
+<path d="M 1168 240 L 1292 156" fill="none" stroke="#5B3FA6" stroke-width="1.7" marker-end="url(#arr-purple)"/>
+<rect x="1200.0" y="190.0" width="90.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1245" y="203.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">check balance</text>
+<path d="M 1042 308 Q 745 438 332 430" fill="none" stroke="#B91C1C" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+<rect x="566.0" y="388.0" width="138.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="635" y="401.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#B91C1C">imbalance -&gt; rollback</text>
+<path d="M 1425 312 Q 1495 515 1455 755" fill="none" stroke="#5B3FA6" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+<rect x="1405.0" y="540.0" width="120.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1465" y="553.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">append audit event</text>
+<path d="M 509 656 Q 560 612 608 584" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="534.0" y="614.0" width="96.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="582" y="627.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">Run Fraud Scan</text>
+<path d="M 509 676 Q 675 688 828 656" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="641.0" y="672.0" width="108.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="695" y="685.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">triage / dismiss</text>
+<path d="M 509 690 Q 730 746 1018 760" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="712.0" y="724.0" width="126.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="775" y="737.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">authorized reversal</text>
+<path d="M 808 565 L 1049 565" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="835.0" y="540.0" width="186.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="928" y="553.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">enabled rules / unique alerts</text>
+<path d="M 758 532 Q 1065 375 1300 162" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="941.0" y="442.0" width="108.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="995" y="455.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">v_transfer_edges</text>
+<path d="M 1020 628 L 1062 595" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="1032.0" y="624.0" width="96.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1080" y="637.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">OPEN/DISMISSED</text>
+<path d="M 1245 748 L 1305 682" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="1222.0" y="715.0" width="132.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1288" y="728.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">mark REVERSED + link</text>
+<path d="M 1252 768 L 1352 780" fill="none" stroke="#5B3FA6" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+<rect x="1252.0" y="780.0" width="96.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1300" y="793.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">audit reversal</text>
+</svg>

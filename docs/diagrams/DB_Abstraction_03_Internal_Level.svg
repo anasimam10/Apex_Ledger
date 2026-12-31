@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="670" viewBox="0 0 1180 670">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+</marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8"/>
+</marker>
+<marker id="arr-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#BE123C"/>
+</marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0F766E"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1180" height="670" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1180" height="56" fill="#0F294A"/>
+<text x="24" y="28" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">ANSI-SPARC Level 3: Internal / Physical Storage &amp; Execution Level (PostgreSQL 16)</text>
+<text x="24" y="46" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#CBD5E1">ApexLedger v3.4 — Partitioning, Covering Indexes, Constraint Triggers, Advisory Locks &amp; Role Privileges</text>
+<rect x="30" y="82" width="545" height="200" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5"/>
+<path d="M 30 90 Q 30 82 38 82 L 567 82 Q 575 82 575 90 L 575 112 L 30 112 Z" fill="#6D28D9"/>
+<text x="42" y="102" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Declarative RANGE Partitioning: journal_entries</text>
+<text x="42" y="130" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">PARTITION BY RANGE (created_at)</text>
+<text x="42" y="148" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">|-- journal_entries_2026_01 .. _2027_12 (24 monthly tables)</text>
+<text x="42" y="166" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">|-- journal_entries_default (catch-all partition)</text>
+<text x="42" y="184" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">Helper: fn_create_journal_partition(p_month DATE)</text>
+<text x="42" y="202" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">PK: (entry_id, created_at) | FK (account_id, ledger_account_id)</text>
+<text x="42" y="220" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">Triggers cloned to all partitions: trg_balance_on_journal,</text>
+<text x="42" y="238" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">  trg_audit_journal, trg_journal_immutable, trg_journal_no_truncate</text>
+<rect x="605" y="82" width="545" height="200" rx="8" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+<path d="M 605 90 Q 605 82 613 82 L 1142 82 Q 1150 82 1150 90 L 1150 112 L 605 112 Z" fill="#0F766E"/>
+<text x="617" y="102" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Physical B-Tree Indexes (sql/02_schema.sql)</text>
+<text x="617" y="130" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">1. idx_journal_account_created:</text>
+<text x="617" y="148" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">   ON journal_entries (account_id, created_at DESC)</text>
+<text x="617" y="166" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">   INCLUDE (entry_type, amount)  -- Index-Only balance scans</text>
+<text x="617" y="184" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">2. idx_journal_transaction:</text>
+<text x="617" y="202" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">   ON journal_entries (transaction_id)</text>
+<text x="617" y="220" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">3. idx_audit_entity_record:</text>
+<text x="617" y="238" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">   ON ledger_audit_log (entity_name, record_id)</text>
+<rect x="30" y="304" width="545" height="195" rx="8" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.5"/>
+<path d="M 30 312 Q 30 304 38 304 L 567 304 Q 575 304 575 312 L 575 334 L 30 334 Z" fill="#BE123C"/>
+<text x="42" y="324" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">PL/pgSQL Triggers &amp; Locking Mechanics (sql/03_triggers.sql)</text>
+<text x="42" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• DEFERRABLE INITIALLY DEFERRED: fn_verify_transaction_balance() checks</text>
+<text x="42" y="370" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">  SUM(DEBIT) = SUM(CREDIT) &amp; &gt;=2 lines per currency at COMMIT.</text>
+<text x="42" y="388" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• Immutability: fn_block_mutation() blocks UPDATE/DELETE/TRUNCATE on</text>
+<text x="42" y="406" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">  journal_entries &amp; ledger_audit_log; fn_guard_transaction() allows POSTED-&gt;REVERSED only.</text>
+<text x="42" y="424" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• Serialization: LEAST/GREATEST FOR UPDATE row locks + pg_advisory_xact_lock(827364).</text>
+<text x="42" y="442" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• Cryptographic Hashing: pgcrypto digest(..., &#x27;sha256&#x27;) &amp; crypt()/gen_salt(&#x27;bf&#x27;).</text>
+<rect x="605" y="304" width="545" height="195" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+<path d="M 605 312 Q 605 304 613 304 L 1142 304 Q 1150 304 1150 312 L 1150 334 L 605 334 Z" fill="#1D4ED8"/>
+<text x="617" y="324" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">PostgreSQL Database Roles &amp; Least Privilege (01 &amp; 06)</text>
+<text x="617" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• apex_owner: Schema &amp; SECURITY DEFINER owner (search_path = public, pg_temp).</text>
+<text x="617" y="370" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• apex_app_user (FastAPI Pool): NO direct write on transactions/journal_entries;</text>
+<text x="617" y="388" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">  NO SELECT on users.password_hash, ledger_audit_log, or idempotency_keys.</text>
+<text x="617" y="406" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">  Granted EXECUTE on sp_*, fn_* + UPDATE(alert_status, dismissed_at) [M11].</text>
+<text x="617" y="424" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• apex_auditor: Read-only verification access to ledger_audit_log &amp; verifiers.</text>
+<text x="617" y="442" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#0F172A">• PUBLIC: All CONNECT, schema, and routine execution privileges REVOKED.</text>
+<rect x="30" y="522" width="1120" height="124" rx="8" fill="#F8FAFC" stroke="#0F294A" stroke-width="1.5"/>
+<path d="M 30 530 Q 30 522 38 522 L 1142 522 Q 1150 522 1150 530 L 1150 552 L 30 552 Z" fill="#0F294A"/>
+<text x="42" y="542" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Security Definer Stored Procedures &amp; Functions Across Lifecycle</text>
+<text x="42" y="570" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">Auth/Reg (09_auth): fn_authenticate_user(), fn_get_user_session_profile(), fn_register_customer(), sp_set_account_status() [ADMIN]</text>
+<text x="42" y="588" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">Money (04_routines): fn_idempotency_begin(), sp_deposit_funds(), sp_execute_transfer(), sp_reverse_transaction(), fn_account_balance()</text>
+<text x="42" y="606" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">Fraud M10/M11: fn_validate_rule_config(), fn_eval_rule_condition(), sp_create_fraud_rule(), sp_update_fraud_rule(),</text>
+<text x="42" y="624" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">               sp_set_fraud_rule_enabled(), sp_delete_fraud_rule(), fn_scan_fraud_rules()</text>
+<text x="42" y="642" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="400" fill="#0F172A">Audit (05_fraud_audit): fn_verify_audit_chain(), fn_verify_ledger_against_audit(), fn_recent_audit_events()</text>
+</svg>

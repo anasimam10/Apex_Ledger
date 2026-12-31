@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="660" viewBox="0 0 1360 660">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#475569"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#C87420"/></marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0F766E"/></marker>
+<marker id="arr-navy" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E5288"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#5B3FA6"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#B91C1C"/></marker>
+</defs>
+<rect x="0" y="0" width="1360" height="660" fill="#FFFFFF"/>
+<text x="680.0" y="34" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0F294A">DFD LEVEL 0  |  APEXLEDGER CONTEXT</text>
+<text x="680.0" y="58" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#334155">One system boundary  •  five external role actors  •  request / result data flows</text>
+<ellipse cx="675" cy="345" rx="165" ry="62" fill="#EBF5F7" stroke="#0F766E" stroke-width="2"/>
+<text x="675" y="332.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">0.0  APEXLEDGER v3.4</text>
+<text x="675" y="349.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">Digital banking, ledger, fraud monitoring,</text>
+<text x="675" y="366.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">rule lifecycle &amp; audit verification</text>
+<rect x="37.5" y="286.0" width="165" height="58" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="120" y="311" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Customer</text>
+<text x="120" y="330" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">CUSTOMER role</text>
+<polygon points="38,445 448,445 458,455 458,509 38,509" fill="#F4F7FB" stroke="#94A3B8" stroke-width="1.2"/>
+<polyline points="448,445 448,455 458,455" fill="none" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="50" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">No external payment gateway or third-party integration.</text>
+<text x="50" y="489.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Customer self-registration provisions an active 0.00 account.</text>
+<rect x="1127.5" y="128.0" width="175" height="54" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="1215" y="151" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Teller</text>
+<text x="1215" y="170" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">TELLER role</text>
+<rect x="1117.5" y="258.0" width="195" height="54" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="1215" y="281" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Administrator</text>
+<text x="1215" y="300" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">ADMIN role</text>
+<rect x="1110.0" y="392.0" width="210" height="56" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="1215" y="416" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Compliance Officer</text>
+<text x="1215" y="435" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">COMPLIANCE_OFFICER</text>
+<rect x="1127.5" y="528.0" width="175" height="54" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="1215" y="551" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Auditor</text>
+<text x="1215" y="570" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">AUDITOR role</text>
+<path d="M 203 302 Q 355 280 512 325" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="159.0" y="272.0" width="372.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="345" y="285.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">Registration / login, account queries, statements, transfers</text>
+<path d="M 512 365 Q 355 390 203 328" fill="none" stroke="#0F766E" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+<rect x="198.0" y="382.0" width="294.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="345" y="395.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#0F766E">Derived balances, statements, transfer receipts</text>
+<path d="M 745 290 Q 915 130 1127 146" fill="none" stroke="#0F766E" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+<rect x="783.0" y="136.0" width="294.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="930" y="149.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#0F766E">Deposit receipts, account / transaction details</text>
+<path d="M 1127 166 Q 945 235 785 298" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="830.0" y="204.0" width="276.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="968" y="217.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">Login, customer lookup, deposits, TX queries</text>
+<path d="M 836 322 Q 975 270 1117 274" fill="none" stroke="#0F766E" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+<rect x="848.0" y="256.0" width="294.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="995" y="269.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#0F766E">Dashboards, user directory, active/custom rules</text>
+<path d="M 1117 298 Q 985 338 840 342" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="803.0" y="326.0" width="384.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="995" y="339.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">Account freeze/activate, deposits, reversals, Rule CRUD/delete</text>
+<path d="M 830 368 Q 965 392 1110 408" fill="none" stroke="#0F766E" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+<rect x="813.0" y="382.0" width="354.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="990" y="395.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#0F766E">Active rules, alerts, JSONB evidence (retention-filtered)</text>
+<path d="M 1110 434 Q 960 472 798 386" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="820.0" y="446.0" width="330.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="985" y="459.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">Run fraud scan, alert triage, suspicious TX reversals</text>
+<path d="M 762 402 Q 920 505 1127 546" fill="none" stroke="#0F766E" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+<rect x="791.0" y="500.0" width="348.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="965" y="513.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#0F766E">SHA-256 chain validity, head hash, ledger parity results</text>
+<path d="M 1127 568 Q 890 622 730 405" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="753.0" y="578.0" width="354.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="930" y="591.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">Login, audit log queries, integrity verification requests</text>
+</svg>

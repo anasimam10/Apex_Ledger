@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="790" viewBox="0 0 1480 790">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#475569"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#C87420"/></marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0F766E"/></marker>
+<marker id="arr-navy" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E5288"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#5B3FA6"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#B91C1C"/></marker>
+</defs>
+<rect x="0" y="0" width="1480" height="790" fill="#FFFFFF"/>
+<text x="740.0" y="34" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0F294A">DFD LEVEL 2B  |  FRAUD DETECTION, RULE BUILDER &amp; LIFECYCLE</text>
+<text x="740.0" y="58" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Admin visual rule CRUD &amp; soft deletion [M10/11]  •  dynamic multi-currency scan  •  retention triage  •  reversal</text>
+<rect x="26.0" y="104.0" width="178" height="48" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="115" y="124" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Administrator</text>
+<text x="115" y="143" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">ADMIN (Rule Mgmt &amp; Rev)</text>
+<rect x="101.0" y="265.0" width="188" height="50" rx="3" fill="#FFF4E5" stroke="#C87420" stroke-width="2"/>
+<text x="195" y="286" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Compliance Officer</text>
+<text x="195" y="305" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#475569">COMPLIANCE_OFFICER</text>
+<polygon points="325,195 910,195 920,205 920,263 325,263" fill="#F4F7FB" stroke="#94A3B8" stroke-width="1.2"/>
+<polyline points="910,195 910,205 920,205" fill="none" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="337" y="217.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">VELOCITY_BURST (window) &amp; LAYERING_CHAIN (recursive CTE, max 5 hops) +</text>
+<text x="337" y="233.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">CONFIGURABLE rules [M10] evaluated per (from_account, currency_code).</text>
+<text x="337" y="249.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#1E293B">Soft-deleted rules [M11] remain in fraud_rules but are skipped in scans.</text>
+<ellipse cx="560" cy="118" rx="134" ry="36" fill="#F4F1FA" stroke="#5B3FA6" stroke-width="2"/>
+<text x="560" y="113.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2B.0 Manage / soft-delete</text>
+<text x="560" y="130.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">fraud rules [M10/M11]</text>
+<path d="M 1129.0 91.0 A 116.0 9 0 0 1 1361.0 91.0 L 1361.0 145.0 A 116.0 9 0 0 1 1129.0 145.0 Z" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<path d="M 1129.0 91.0 A 116.0 9 0 0 0 1361.0 91.0" fill="none" stroke="#C86D1F" stroke-width="1.6"/>
+<text x="1245" y="109.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">fraud_rules</text>
+<text x="1245" y="125.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">min_count • min_amount • window</text>
+<text x="1245" y="140.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">rule_config JSONB [M10/M11]</text>
+<ellipse cx="1245" cy="280" rx="158" ry="40" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<text x="1245" y="275.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2B.1 fn_scan_fraud_rules()</text>
+<text x="1245" y="292.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">read active non-deleted rules + edges</text>
+<ellipse cx="740" cy="365" rx="174" ry="42" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<text x="740" y="360.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2B.2 Evaluate VELOCITY_BURST,</text>
+<text x="740" y="377.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">LAYERING_CHAIN &amp; CONFIGURABLE [M10]</text>
+<ellipse cx="740" cy="472" rx="128" ry="36" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<text x="740" y="467.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2B.3 Persist unique alert</text>
+<text x="740" y="484.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">with JSONB evidence</text>
+<path d="M 346.0 526.0 A 99.0 9 0 0 1 544.0 526.0 L 544.0 574.0 A 99.0 9 0 0 1 346.0 574.0 Z" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<path d="M 346.0 526.0 A 99.0 9 0 0 0 544.0 526.0" fill="none" stroke="#C86D1F" stroke-width="1.6"/>
+<text x="445" y="541.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">fraud_alerts</text>
+<text x="445" y="557.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">alert_status • evidence_data</text>
+<text x="445" y="572.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">dismissed_at TIMESTAMPTZ [M11]</text>
+<ellipse cx="340" cy="650" rx="134" ry="38" fill="#FFF7EB" stroke="#C86D1F" stroke-width="2"/>
+<text x="340" y="645.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2B.4 Compliance triage &amp;</text>
+<text x="340" y="662.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">retention filter [M11]</text>
+<ellipse cx="340" cy="742" rx="136" ry="36" fill="#EDF4FA" stroke="#1E5288" stroke-width="2"/>
+<text x="340" y="737.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2B.5 sp_reverse_transaction</text>
+<text x="340" y="754.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A">new reversal + mirrored lines</text>
+<path d="M 549.0 725.0 A 76.0 9 0 0 1 701.0 725.0 L 701.0 759.0 A 76.0 9 0 0 1 549.0 759.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 549.0 725.0 A 76.0 9 0 0 0 701.0 725.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="625" y="749.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">transaction_reversals</text>
+<path d="M 726.0 725.0 A 74.0 9 0 0 1 874.0 725.0 L 874.0 759.0 A 74.0 9 0 0 1 726.0 759.0 Z" fill="#F4F1FA" stroke="#5B3FA6" stroke-width="2"/>
+<path d="M 726.0 725.0 A 74.0 9 0 0 0 874.0 725.0" fill="none" stroke="#5B3FA6" stroke-width="1.6"/>
+<text x="800" y="749.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">ledger_audit_log</text>
+<path d="M 911.0 723.0 A 94.0 9 0 0 1 1099.0 723.0 L 1099.0 761.0 A 94.0 9 0 0 1 911.0 761.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 911.0 723.0 A 94.0 9 0 0 0 1099.0 723.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1005" y="741.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">journal_entries</text>
+<text x="1005" y="756.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">DEBIT / CREDIT transfer lines</text>
+<path d="M 1145.0 723.0 A 100.0 9 0 0 1 1345.0 723.0 L 1345.0 761.0 A 100.0 9 0 0 1 1145.0 761.0 Z" fill="#EBF9F9" stroke="#0F766E" stroke-width="2"/>
+<path d="M 1145.0 723.0 A 100.0 9 0 0 0 1345.0 723.0" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1245" y="741.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">accounts • transactions</text>
+<text x="1245" y="756.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F172A">POSTED transfer edges</text>
+<path d="M 204 122 L 426 118" fill="none" stroke="#5B3FA6" stroke-width="1.7" marker-end="url(#arr-purple)"/>
+<rect x="201.0" y="92.0" width="228.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="315" y="105.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">create / edit / toggle / soft-delete</text>
+<path d="M 694 118 L 1129 118" fill="none" stroke="#5B3FA6" stroke-width="1.7" marker-end="url(#arr-purple)"/>
+<rect x="778.0" y="92.0" width="264.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="910" y="105.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">validate rule_config JSONB / deleted flags</text>
+<path d="M 650 144 Q 1035 215 995 550 Q 985 655 835 716" fill="none" stroke="#5B3FA6" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+<rect x="926.0" y="505.0" width="138.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="995" y="518.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">trg_audit_fraud_rules</text>
+<path d="M 92 152 Q 36 530 205 738" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="14.0" y="485.0" width="162.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="95" y="498.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">ADMIN-authorized reversal</text>
+<path d="M 289 286 L 1087 278" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="586.0" y="264.0" width="198.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="685" y="277.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">explicit Run Fraud Scan request</text>
+<path d="M 225 315 Q 258 465 315 612" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="143.0" y="428.0" width="264.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="275" y="441.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">filter / triage (OPEN/CONFIRMED/DISMISSED)</text>
+<path d="M 178 315 Q 112 565 205 728" fill="none" stroke="#C87420" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="82.0" y="612.0" width="126.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="145" y="625.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C87420">COMPLIANCE reversal</text>
+<path d="M 1245 154 L 1245 240" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="1247.0" y="188.0" width="162.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1328" y="201.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">enabled non-deleted rules</text>
+<path d="M 1105 300 L 895 348" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="928.0" y="302.0" width="174.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1015" y="315.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">active edges + rule configs</text>
+<path d="M 740 407 L 740 436" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="742.0" y="412.0" width="186.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="835" y="425.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">findings + &lt;=25 window_tx_ids</text>
+<path d="M 615 478 L 538 525" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="550.0" y="502.0" width="144.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="622" y="515.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">ON CONFLICT DO NOTHING</text>
+<path d="M 378 578 L 352 612" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="163.0" y="584.0" width="204.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="265" y="597.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">active alerts (retention filter)</text>
+<path d="M 392 616 L 422 582" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="410.0" y="598.0" width="144.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="482" y="611.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">set/clear dismissed_at</text>
+<path d="M 340 688 L 340 706" fill="none" stroke="#C86D1F" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+<rect x="350.0" y="687.0" width="72.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="386" y="700.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#C86D1F">reverse TX</text>
+<path d="M 476 742 L 549 742" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="467.0" y="715.0" width="90.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="512" y="728.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">reversal link</text>
+<path d="M 455 762 Q 625 782 732 756" fill="none" stroke="#5B3FA6" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+<rect x="595.0" y="768.0" width="60.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="625" y="781.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#5B3FA6">audit TX</text>
+<path d="M 450 722 Q 735 678 912 724" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="679.0" y="672.0" width="138.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="748" y="685.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">mirrored DEBIT/CREDIT</text>
+<path d="M 1245 714 L 1245 320" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="1236.0" y="510.0" width="192.0" height="20.0" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="0.7"/>
+<text x="1332" y="523.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#475569">v_transfer_edges (POSTED only)</text>
+</svg>
