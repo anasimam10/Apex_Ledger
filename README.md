@@ -4,11 +4,13 @@
 
 ---
 
-Team Members : Syed Anas Imam
-               Hafsa Faizee
-               Haroon Afzal
-               Abiha Kashif
-               Sandal 
+## 👥 Team Members
+
+- **Syed Anas Imam**
+- **Hafsa Faizee**
+- **Haroon Afzal**
+- **Abiha Kashif**
+- **Sandal**
 
 ## 1. Project Introduction & Main Objectives
 
